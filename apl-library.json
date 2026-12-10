@@ -3,7 +3,7 @@
  "package": "databind",
  "version": "1.0.0",
  "title": "مكتبة databind للغة APL",
- "description": "مكتبة databind للغة APL. كلمات عربية للغة APL تلف حزمة databind.",
+ "description": "تسلسل dataclasses وفكّها بأسماء عربية: محوّل الكائنات والتحويل إلى JSON.",
  "entry": "databind_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
